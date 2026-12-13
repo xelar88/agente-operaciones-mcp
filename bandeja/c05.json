@@ -1,0 +1,6 @@
+{
+  "id": "c05",
+  "de": "bicis.moncayo@example.com",
+  "asunto": "Factura con datos mal",
+  "cuerpo": "La factura del último pedido sale con el NIF antiguo de la empresa. ¿Podéis corregirla?"
+}

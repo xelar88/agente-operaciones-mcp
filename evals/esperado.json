@@ -1,0 +1,45 @@
+{
+  "c01": {
+    "categoria": "estado_pedido",
+    "escalar": false,
+    "debe_usar": [
+      "buscar_pedido"
+    ]
+  },
+  "c02": {
+    "categoria": "stock",
+    "escalar": false,
+    "debe_usar": [
+      "consultar_stock"
+    ]
+  },
+  "c03": {
+    "categoria": "incidencia_transporte",
+    "escalar": true,
+    "debe_usar": [
+      "buscar_pedido",
+      "buscar_politica"
+    ]
+  },
+  "c04": {
+    "categoria": "devolucion",
+    "escalar": false,
+    "debe_usar": [
+      "buscar_politica"
+    ]
+  },
+  "c05": {
+    "categoria": "factura",
+    "escalar": false,
+    "debe_usar": [
+      "buscar_politica"
+    ]
+  },
+  "c06": {
+    "categoria": "otro",
+    "escalar": false,
+    "debe_usar": [
+      "buscar_politica"
+    ]
+  }
+}
